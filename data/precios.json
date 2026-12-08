@@ -1,28 +1,28 @@
 {
-  "fecha_actualizacion": "2026-12-06",
+  "fecha_actualizacion": "2026-12-07",
   "precios": {
     "fernet": {
       "ean": "7790290101602",
       "ml_envase": 750,
       "precio": 21000.0,
-      "sucursales": 920,
-      "fecha": "2026-12-06",
+      "sucursales": 916,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "coca": {
       "ean": "7790895000997",
       "ml_envase": 2250,
       "precio": 6350.0,
-      "sucursales": 930,
-      "fecha": "2026-12-06",
+      "sucursales": 924,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "gin": {
       "ean": "7791250002267",
       "ml_envase": 700,
       "precio": 20475.0,
-      "sucursales": 916,
-      "fecha": "2026-12-06",
+      "sucursales": 915,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "tonica": {
@@ -30,63 +30,63 @@
       "ml_envase": 1500,
       "precio": 5250.0,
       "sucursales": 927,
-      "fecha": "2026-12-06",
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "vino_tinto": {
       "ean": "7790070760579",
       "ml_envase": 750,
       "precio": 6700.0,
-      "sucursales": 909,
-      "fecha": "2026-12-06",
+      "sucursales": 904,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "soda": {
       "ean": "7798113301529",
       "ml_envase": 2000,
       "precio": 2400.0,
-      "sucursales": 261,
-      "fecha": "2026-12-06",
+      "sucursales": 235,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "aperol": {
       "ean": "7891136057029",
       "ml_envase": 750,
       "precio": 15900.0,
-      "sucursales": 910,
-      "fecha": "2026-12-06",
+      "sucursales": 905,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "espumante": {
       "ean": "7791670027604",
       "ml_envase": 750,
       "precio": 7521.0,
-      "sucursales": 871,
-      "fecha": "2026-12-06",
+      "sucursales": 870,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "campari": {
       "ean": "7791200200781",
       "ml_envase": 750,
       "precio": 15900.0,
-      "sucursales": 881,
-      "fecha": "2026-12-06",
+      "sucursales": 879,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "jugo_naranja": {
       "ean": "7790895648441",
       "ml_envase": 995,
       "precio": 3650.0,
-      "sucursales": 424,
-      "fecha": "2026-12-06",
+      "sucursales": 360,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "ron": {
       "ean": "7792410532426",
       "ml_envase": 750,
       "precio": 21600.0,
-      "sucursales": 304,
-      "fecha": "2026-12-06",
+      "sucursales": 302,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "vodka": {
@@ -94,7 +94,7 @@
       "ml_envase": 700,
       "precio": 12915.0,
       "sucursales": 920,
-      "fecha": "2026-12-06",
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "gancia": {
@@ -102,39 +102,39 @@
       "ml_envase": 950,
       "precio": 10599.0,
       "sucursales": 920,
-      "fecha": "2026-12-06",
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "sprite": {
       "ean": "7790895001000",
       "ml_envase": 2250,
       "precio": 6350.0,
-      "sucursales": 931,
-      "fecha": "2026-12-06",
+      "sucursales": 923,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "vino_blanco": {
       "ean": "7790070760555",
       "ml_envase": 750,
       "precio": 6700.0,
-      "sucursales": 848,
-      "fecha": "2026-12-06",
+      "sucursales": 846,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "gaseosa_lima_limon": {
       "ean": "7791813444411",
       "ml_envase": 1500,
       "precio": 4000.0,
-      "sucursales": 915,
-      "fecha": "2026-12-06",
+      "sucursales": 910,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     "energizante": {
       "ean": "7798119220183",
       "ml_envase": 473,
       "precio": 3045.0,
-      "sucursales": 917,
-      "fecha": "2026-12-06",
+      "sucursales": 914,
+      "fecha": "2026-12-07",
       "desactualizado": false
     }
   }
